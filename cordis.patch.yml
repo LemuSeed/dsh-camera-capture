@@ -1,0 +1,3 @@
+- insert:
+    - id: camera-capture
+      name: '@lemuseed/dsh-camera-capture'

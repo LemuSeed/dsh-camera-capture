@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "相机拍照",
+    "description": "用设备相机拍照，并作为普通图片附件直接加入对话草稿，无需手动选择文件。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Camera capture",
+    "description": "Capture a photo with the device camera and add it to the conversation draft as an ordinary image attachment.",
+    "detail": "docs/DETAIL.md"
+  }
+}

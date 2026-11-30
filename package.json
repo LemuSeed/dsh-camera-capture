@@ -1,0 +1,60 @@
+{
+  "name": "@lemuseed/dsh-camera-capture",
+  "version": "1.0.0",
+  "description": "Camera capture button for the DeepSeek Harness composer: snap a photo on phone or tablet and add it straight to the conversation draft — no file picker.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "LemuSeed",
+    "email": "190879556+LemuSeed@users.noreply.github.com",
+    "url": "https://github.com/LemuSeed"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "camera",
+    "photo",
+    "attachment"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LemuSeed/dsh-camera-capture.git"
+  },
+  "homepage": "https://github.com/LemuSeed/dsh-camera-capture#readme",
+  "bugs": {
+    "url": "https://github.com/LemuSeed/dsh-camera-capture/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": false,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.2-rc.4 <0.3.0"
+  }
+}
