@@ -6,6 +6,11 @@ draft exactly like a file picked with **Attach file** — the photo appears in t
 draft's attachment rail, uploads through the ordinary image path, and is sent with
 the next message.
 
+<p align="center">
+  <img src="screenshot-capture.png" alt="Camera viewfinder" width="49%">
+  <img src="screenshot-draft.png" alt="Photo in the draft attachment rail" width="49%">
+</p>
+
 ## Usage
 
 1. Open the composer on a device with a camera.

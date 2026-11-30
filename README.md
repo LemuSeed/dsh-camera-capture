@@ -8,6 +8,11 @@ full-screen viewfinder, captures a still frame, and adds the result to the draft
 attachment rail exactly like an attached file. Send the message and the model sees
 the photo.
 
+<p align="center">
+  <img src="docs/screenshot-capture.png" alt="Camera viewfinder open over the conversation, with a shutter button, Switch camera and Close" width="49%">
+  <img src="docs/screenshot-draft.png" alt="The captured photo shown as a thumbnail in the composer draft attachment rail" width="49%">
+</p>
+
 English | [中文](#中文说明)
 
 ---
@@ -172,7 +177,7 @@ Apache-2.0 — see [LICENSE](./LICENSE).
 用设备相机拍一张照片，直接放进 DeepSeek Harness 的对话草稿，不用打开文件选择器。
 
 输入框控件区会出现一个相机按钮。点开后是全屏取景器，拍下的照片会像附件一样
-进入草稿的附件条，发消息时模型就能看到。
+进入草稿的附件条，发消息时模型就能看到。（截图见上方）
 
 **特性**
 
